@@ -1,0 +1,22 @@
+{
+  "name": "solana-dex-swap-mvp",
+  "version": "1.0.0",
+  "description": "Solana DEX AMM Swap CLI MVP - SOL to USDC swap via Raydium CLMM",
+  "main": "swap.ts",
+  "scripts": {
+    "swap": "npx tsx swap.ts"
+  },
+  "dependencies": {
+    "@raydium-io/raydium-sdk-v2": "latest",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.95.8",
+    "decimal.js": "^10.6.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.2.0",
+    "@types/node": "^20",
+    "tsx": "latest",
+    "typescript": "^5"
+  }
+}

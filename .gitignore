@@ -1,0 +1,6 @@
+dev-wallet.json
+key_info.txt
+.env
+node_modules/
+dist/
+*.log
